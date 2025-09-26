@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name -->
+    <string name="app_name">Clase7</string>
+
+    <!-- Login Screen -->
+    <string name="login_screen_text">Iniciar Sesión</string>
+    <string name="login_screen_success">¡Bienvenido!</string>
+    <string name="login_screen_login_button">Iniciar Sesión</string>
+    <string name="login_screen_register_button">Registrarse</string>
+    <string name="login_error">Falló el inicio de sesión</string>
+
+    <!-- Register Screen -->
+    <string name="register_screen_text">Registro de Usuario</string>
+    <string name="register_screen_register_button">Registrarse</string>
+    <string name="register_success">Registro Exitoso</string>
+    <string name="register_error">Error: %1$s</string>
+    <string name="passwords_not_match">Las contraseñas no coinciden</string>
+
+    <!-- Fields -->
+    <string name="fields_email">Email</string>
+    <string name="fields_password">Contraseña</string>
+    <string name="fields_confirm_password">Confirmar Contraseña</string>
+    <string name="fields_roles">Roles</string>
+
+    <!-- Navigation -->
+    <string name="nav_back">Regresar</string>
+    <string name="nav_logout">Cerrar Sesión</string>
+    <string name="nav_exit">Salir</string>
+    <string name="nav_to_users">Ir a usuarios</string>
+
+    <!-- Users Screen -->
+    <string name="users_title">Lista de Usuarios</string>
+    <string name="users_new_user">Nuevo usuario</string>
+    <string name="users_email_label">Email: %1$s</string>
+    <string name="users_roles_label">Roles: %1$s</string>
+    <string name="users_loading">Cargando usuarios...</string>
+    <string name="users_empty">No hay usuarios disponibles</string>
+
+    <!-- Users Form -->
+    <string name="users_form_title">Agregar Usuario</string>
+    <string name="users_form_save">Guardar</string>
+    <string name="users_form_cancel">Cancelar</string>
+    <string name="users_form_success">Usuario guardado exitosamente</string>
+    <string name="users_form_error">Error al guardar usuario</string>
+
+    <!-- Validations -->
+    <string name="validation_email_required">El email es requerido</string>
+    <string name="validation_email_invalid">El email es inválido</string>
+    <string name="validation_password_required">La contraseña es requerida</string>
+    <string name="validation_password_min_length">La contraseña debe tener al menos 6 caracteres</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_user_icon">Icono de usuario</string>
+    <string name="cd_email_icon">Icono de email</string>
+    <string name="cd_password_icon">Icono de contraseña</string>
+    <string name="cd_back_button">Botón regresar</string>
+    <string name="cd_logout_button">Botón cerrar sesión</string>
+    <string name="cd_menu_button">Botón menú</string>
+
+    <!-- Common -->
+    <string name="loading">Cargando...</string>
+    <string name="error_generic">Ha ocurrido un error</string>
+    <string name="success">Éxito</string>
+    <string name="user_name" />
+    <string name="user_email" />
+    <string name="user_phone" />
+    <string name="user_menu" />
+</resources>
